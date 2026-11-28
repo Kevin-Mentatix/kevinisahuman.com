@@ -1,0 +1,21 @@
+{
+ "metaDescription": "Kevin breaks down Google's patent for a personal AI TV channel starring you as an avatar, and what psychographic data and AI media mean for Hollywood.",
+ "summary": "This video covers Google's patent application for a personal AI TV channel that stars the viewer as an avatar with a copy of their voice, and what Kevin thinks it means for media. Kevin reports that the system turns watch history, location, and age bracket into a prompt for an AI video model, with an ad stitcher inserting ads. He argues Google's data would support deeper psychographic profiling and that unified data enables behavior modification. He says it is only a patent and not coming to market soon. Kevin worries personalized AI content will replace shared art in Hollywood, and criticizes Google and social media for serving predicted rather than chosen content.",
+ "keyMoments": [
+  {
+   "t": 0,
+   "label": "Google's Personal AI TV Channel Patent"
+  }
+ ],
+ "entities": [
+  "Google",
+  "Truman Show",
+  "Psychographics",
+  "Hollywood",
+  "Netflix",
+  "YouTube",
+  "TikTok",
+  "AI avatars",
+  "Patents"
+ ]
+}
