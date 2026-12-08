@@ -1,0 +1,22 @@
+{
+ "metaDescription": "Kevin reacts to Thomas Massie's remarks on AI, Nvidia's Jensen Huang, Amazon's open-weight model, and claims of AI regulatory capture.",
+ "summary": "This video is Kevin's commentary on open-source AI, built around a clip of Rep. Thomas Massie dismissing AI doom and the China arms-race framing. Kevin argues the arms race is a fallacy created to stoke regulatory capture. He points to Nvidia CEO Jensen Huang backing open weights and to Amazon releasing an open-weight model that he says benchmarks well. Kevin says he once believed Eliezer Yudkowsky's AI-doom argument but now thinks doomerism traces back to effective altruists and rationalists. He claims Anthropic and OpenAI are pressuring the government to restrict open-source AI, possibly using the TikTok-sale playbook.",
+ "keyMoments": [
+  {
+   "t": 0,
+   "label": "Why The AI Arms Race Is Fallacy"
+  }
+ ],
+ "entities": [
+  "Thomas Massie",
+  "Jensen Huang",
+  "Nvidia",
+  "Amazon Web Services",
+  "Anthropic",
+  "OpenAI",
+  "Eliezer Yudkowsky",
+  "Effective Altruism",
+  "Regulatory Capture",
+  "Open-Weight Models"
+ ]
+}
