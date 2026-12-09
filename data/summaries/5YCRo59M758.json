@@ -1,0 +1,50 @@
+{
+ "metaDescription": "Kevin's first YouTube Hangout Stream: Tupacabra's AI Nuremberg 1561 trailers, Mike Shake's mace whip, and a bullet-collision video, plus a Los Angeles quake.",
+ "summary": "This is Kevin's first Hangout Stream on YouTube, a looser, unstructured live format where he watches viewer-submitted links and chats. Kevin describes the magnitude 5.0 earthquake off Manhattan Beach near Los Angeles that morning. He then watches AI-made UFO trailers by creator Tupacabra, including Nuremberg 1561 and a satirical SLAB trailer, which he says mocks Palmer Luckey and Peter Thiel. Most of the stream covers Mike Shake's video of a steel-ball mace whip, a chain-whip video from an Australian channel, and a Ballistic High Speed video colliding two bullets midair. Kevin also announces a stream with Trip Over Drip the next day.",
+ "keyMoments": [
+  {
+   "t": 0,
+   "label": "Hangout Stream Format Explained"
+  },
+  {
+   "t": 510,
+   "label": "Los Angeles Earthquake Cluster Recap"
+  },
+  {
+   "t": 926,
+   "label": "Tupacabra's AI Nuremberg 1561 Trailers"
+  },
+  {
+   "t": 1530,
+   "label": "SLAB Parody Trailer and Peter Thiel"
+  },
+  {
+   "t": 1954,
+   "label": "Mike Shake's Steel Ball Mace Whip"
+  },
+  {
+   "t": 3963,
+   "label": "Australian Channel's Giant Chain Whip"
+  },
+  {
+   "t": 5208,
+   "label": "Ballistic High Speed Bullet Collision"
+  },
+  {
+   "t": 5671,
+   "label": "Trip Over Drip Stream Announcement"
+  }
+ ],
+ "entities": [
+  "Hangout Stream",
+  "Tupacabra",
+  "Nuremberg 1561",
+  "SLAB",
+  "Palmer Luckey",
+  "Peter Thiel",
+  "Mike Shake",
+  "Ballistic High Speed",
+  "Trip Over Drip",
+  "Los Angeles earthquake"
+ ]
+}
