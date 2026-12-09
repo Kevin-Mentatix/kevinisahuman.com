@@ -1,0 +1,43 @@
+{
+ "metaDescription": "Kevin breaks down the joint statement from Anthropic, Amazon, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI and Oracle urging a move to NIST post-quantum cryptography.",
+ "summary": "This video covers the joint statement from Anthropic, Amazon, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle urging organizations to adopt NIST post-quantum cryptography standards. Kevin argues the vague public messaging, which comes from companies, three US agencies and Cloudflare's CEO, tells people to act without explaining the threat. He explains post-quantum cryptography, says quantum computing does not yet exist at scale, and offers his theory that AI companies hoped AI would help build quantum computers. He suggests part of this is regulatory capture, but says it may be something different.",
+ "keyMoments": [
+  {
+   "t": 0,
+   "label": "The Joint Statement From AI Companies"
+  },
+  {
+   "t": 136,
+   "label": "What Post-Quantum Cryptography Is"
+  },
+  {
+   "t": 185,
+   "label": "Why Quantum Computing Is Still Far Off"
+  },
+  {
+   "t": 321,
+   "label": "Timeline of Anthropic, NSA, and Cloudflare Statements"
+  },
+  {
+   "t": 504,
+   "label": "Regulatory Capture or Something Different"
+  }
+ ],
+ "entities": [
+  "Anthropic",
+  "Amazon",
+  "Apple",
+  "Cloudflare",
+  "Google",
+  "Meta",
+  "Microsoft",
+  "OpenAI",
+  "Oracle",
+  "NIST",
+  "post-quantum cryptography",
+  "NSA",
+  "Shor's algorithm",
+  "IBM",
+  "regulatory capture"
+ ]
+}
