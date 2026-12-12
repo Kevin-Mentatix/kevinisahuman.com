@@ -1,0 +1,50 @@
+{
+ "metaDescription": "Kevin streams on Dario Amodei's horse, Bill Gates's cyberattack warnings, and a claim that Anthropic's GTG-1002 Chinese hacking report was fabricated.",
+ "summary": "This livestream covers Dario Amodei's horse, rising cyberattack headlines, and a claim that Anthropic faked a Chinese AI cyberattack. Kevin reacts to Time's report that Amodei consults a horse named Calypso, then questions Bill Gates's cyberattack warnings and Tasha McCauley's background. Most of the stream relays an X post by Kim Chi Spicy alleging Anthropic's November 2025 GTG-1002 report lacked verifiable evidence, victims, or indicators. Kevin says it looks fabricated, ties it to regulatory capture and possible AI nationalization, and urges viewers to talk to each other.",
+ "keyMoments": [
+  {
+   "t": 0,
+   "label": "Stream Opening And Community Intro"
+  },
+  {
+   "t": 691,
+   "label": "Dario Amodei And His Horse"
+  },
+  {
+   "t": 1633,
+   "label": "Bill Gates And Cyberattack Warnings"
+  },
+  {
+   "t": 2302,
+   "label": "Tasha McCauley, RAND, And Geosim"
+  },
+  {
+   "t": 2878,
+   "label": "Kim Chi Spicy On GTG-1002"
+  },
+  {
+   "t": 4013,
+   "label": "Claude Cyber-Espionage Claims Explained"
+  },
+  {
+   "t": 4889,
+   "label": "China, Open Source, And Data Centers"
+  },
+  {
+   "t": 5895,
+   "label": "AI Nationalization And Regulatory Capture"
+  }
+ ],
+ "entities": [
+  "Anthropic",
+  "Dario Amodei",
+  "Claude",
+  "GTG-1002",
+  "Kim Chi Spicy",
+  "Bill Gates",
+  "Joseph Gordon-Levitt",
+  "Tasha McCauley",
+  "RAND Corporation",
+  "Effective altruism"
+ ]
+}
