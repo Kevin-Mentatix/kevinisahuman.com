@@ -1,0 +1,37 @@
+{
+ "metaDescription": "Kevin covers Time's Person of the Year interview where Anthropic CEO Dario Amodei says he consults his horse Calypso, plus Anthropic's military sales.",
+ "summary": "This video covers Kevin's reaction to Time magazine's profile of Anthropic CEO Dario Amodei, who says he sometimes consults his horse, Calypso, at his vacation home in Italy before major decisions. Kevin notes that Amodei's sister Daniela, Anthropic's president, uses stuffed animals to work through management decisions. Kevin criticizes effective altruism, citing a machine built to put shrimp to sleep before slaughter, and highlights an X parody account posing as Amodei's horse. He also plays an interview clip where Amodei could not say how many militaries Anthropic sells Claude to. Kevin claims Claude was used in a US strike on a school in Iran.",
+ "keyMoments": [
+  {
+   "t": 0,
+   "label": "Dario Amodei Consults His Horse"
+  },
+  {
+   "t": 138,
+   "label": "Daniela Amodei's Stuffed Animal Consultants"
+  },
+  {
+   "t": 185,
+   "label": "Effective Altruism and the Shrimp Machine"
+  },
+  {
+   "t": 323,
+   "label": "Dario Amodei's Horse Account on X"
+  },
+  {
+   "t": 415,
+   "label": "Calypso and Anthropic's Military Sales"
+  }
+ ],
+ "entities": [
+  "Dario Amodei",
+  "Anthropic",
+  "Claude",
+  "Daniela Amodei",
+  "Time magazine",
+  "Calypso",
+  "Effective altruism",
+  "Sam Bankman-Fried",
+  "Iran"
+ ]
+}
