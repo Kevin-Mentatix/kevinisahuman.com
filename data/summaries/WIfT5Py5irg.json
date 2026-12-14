@@ -1,0 +1,47 @@
+{
+ "metaDescription": "Kevin examines claims that Anthropic's November 2025 report on a Chinese state-sponsored AI cyber attack (GTG-1002) lacked evidence, citing creator Kimchi Spicy.",
+ "summary": "This video presents Kevin's case, drawn largely from X creator Kimchi Spicy, that Anthropic's November 2025 report on a Chinese state-sponsored AI cyber espionage campaign (GTG-1002) may have been fabricated. Kevin reports that the claimed 30 targets produced no named victims, breach filings, government confirmations, or technical indicators. He relays allegations that Anthropic softened its attack-speed and China attribution claims, and that a witness gave inaccurate testimony to Congress. Kevin argues the story helped fuel export controls, the IPO, and regulatory capture, and that AI agents still hallucinate and need human oversight.",
+ "keyMoments": [
+  {
+   "t": 0,
+   "label": "Claim Anthropic Staged Cyber Attack"
+  },
+  {
+   "t": 96,
+   "label": "What Anthropic's GTG-1002 Report Said"
+  },
+  {
+   "t": 233,
+   "label": "Missing Victims, Filings, and Evidence"
+  },
+  {
+   "t": 278,
+   "label": "Walk-Backs and Congressional Testimony Claims"
+  },
+  {
+   "t": 553,
+   "label": "Anthropic's Own Account of the Attack"
+  },
+  {
+   "t": 598,
+   "label": "Rogue Agents Narrative and Hallucinations"
+  },
+  {
+   "t": 784,
+   "label": "Regulatory Capture and Manufactured Consent"
+  }
+ ],
+ "entities": [
+  "Anthropic",
+  "Claude Code",
+  "GTG-1002",
+  "Kimchi Spicy",
+  "China",
+  "Congress",
+  "Pentagon",
+  "Dario Amodei",
+  "Pete Hegseth",
+  "OpenAI",
+  "Regulatory capture"
+ ]
+}
