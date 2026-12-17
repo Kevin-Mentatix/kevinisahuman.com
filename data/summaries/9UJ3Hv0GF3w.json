@@ -1,0 +1,36 @@
+{
+ "metaDescription": "Kevin argues Anthropic, OpenAI and xAI are running out of training data, that AI progress is slowing, and that AI doom claims from Yudkowsky-linked circles are overblown.",
+ "summary": "This video is Kevin's argument that major AI companies, including Anthropic, OpenAI and xAI, are running out of training data and are not being honest about it. Kevin theorizes that models have already been trained on nearly everything, which he says explains why new releases feel like small hops rather than leaps. He disputes claims that nobody understands AI, calling them a sales pitch, and argues the companies miscalculated both the data supply and quantum computing progress. Kevin says AI doom narratives come from rationalist circles around Eliezer Yudkowsky, and that he believes the companies do not truly fear their own technology. These are Kevin's opinions and theories.",
+ "keyMoments": [
+  {
+   "t": 0,
+   "label": "Running Out of Training Data"
+  },
+  {
+   "t": 92,
+   "label": "Why \"We Don't Understand AI\" Is Misleading"
+  },
+  {
+   "t": 183,
+   "label": "Technology Hitting a Ceiling"
+  },
+  {
+   "t": 278,
+   "label": "Miscalculated Data and Quantum Computing"
+  },
+  {
+   "t": 371,
+   "label": "Doomerism and Yudkowsky's Rationalist Circle"
+  }
+ ],
+ "entities": [
+  "Anthropic",
+  "OpenAI",
+  "xAI",
+  "Eliezer Yudkowsky",
+  "Rationalism",
+  "AI training data",
+  "Quantum computing",
+  "AI doomerism"
+ ]
+}

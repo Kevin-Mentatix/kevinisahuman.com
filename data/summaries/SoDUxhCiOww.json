@@ -1,0 +1,50 @@
+{
+ "metaDescription": "Kevin reacts to Edward Snowden's talk on AI-driven surveillance, covering Toka, Palantir, pre-crime, and why he thinks AI hype is overstated.",
+ "summary": "This live stream is Kevin's commentary on an Edward Snowden talk about how AI enables mass surveillance. Kevin plays clips in which Snowden argues that decades of stockpiled data, faster audio and video analysis, and on-chip models could make large-scale monitoring cheap. Kevin adds his own views: he points to the offensive cyber firm Toka and to Palantir, speculates that Meta's metaverse may have been repurposed for pre-crime modeling, and argues AI companies are running out of training data. He also says AI doom claims are exaggerated, doubts recursive self-improvement without quantum computing, and urges viewers to stay human.",
+ "keyMoments": [
+  {
+   "t": 0,
+   "label": "Stream Opening And Community Shoutouts"
+  },
+  {
+   "t": 970,
+   "label": "Introducing Edward Snowden's Talk"
+  },
+  {
+   "t": 1474,
+   "label": "Audio Ingestion And Mass Surveillance"
+  },
+  {
+   "t": 1841,
+   "label": "Toka And Hijacked IoT Cameras"
+  },
+  {
+   "t": 2157,
+   "label": "Total Information Awareness And Palantir"
+  },
+  {
+   "t": 2851,
+   "label": "Meta's Metaverse And Pre-Crime Theory"
+  },
+  {
+   "t": 3641,
+   "label": "Snowden On The Tyranny Of Averages"
+  },
+  {
+   "t": 4376,
+   "label": "Recursive Self-Improvement And Quantum Computing"
+  }
+ ],
+ "entities": [
+  "Edward Snowden",
+  "NSA",
+  "Toka",
+  "Palantir",
+  "Peter Thiel",
+  "Meta",
+  "Nvidia Whisper",
+  "Total Information Awareness",
+  "Moore's Law",
+  "Panopticon Index"
+ ]
+}
