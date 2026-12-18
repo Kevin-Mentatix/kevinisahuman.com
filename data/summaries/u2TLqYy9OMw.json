@@ -1,0 +1,50 @@
+{
+ "metaDescription": "Kevin breaks down Edward Snowden's warning on AI surveillance: on-chip video and voice analysis, Toka-style camera hacking, and a push for freedom from the system.",
+ "summary": "This video is Kevin's commentary on a talk by Edward Snowden about how AI will make the surveillance state far more invasive. Snowden says AI models now process video and audio cheaply enough to run on chips in cameras and phones, which could expose private habits and speech. Kevin adds that Toka, an Israeli offensive cyber firm co-founded by Ehud Barak and backed by a16z, reportedly can access and alter camera footage. Kevin says governments could fuse this data to predict behavior, as in Minority Report. Snowden also argues AI trains on the average and warns against systems that punish deviation. He closes by calling for freedom from the system.",
+ "keyMoments": [
+  {
+   "t": 0,
+   "label": "Snowden Warns AI Will Predict Behavior"
+  },
+  {
+   "t": 139,
+   "label": "From Phone Taps To Mass Video Analysis"
+  },
+  {
+   "t": 274,
+   "label": "Surveillance AI Moving Onto Cheap Chips"
+  },
+  {
+   "t": 319,
+   "label": "Toka And Hackable IoT Cameras"
+  },
+  {
+   "t": 413,
+   "label": "Linking Faces, Voices, And Camera Feeds"
+  },
+  {
+   "t": 549,
+   "label": "Stockpiled Data Feeds AI Training"
+  },
+  {
+   "t": 639,
+   "label": "AI Trains On The Average"
+  },
+  {
+   "t": 914,
+   "label": "Snowden's Call For Freedom From Systems"
+  }
+ ],
+ "entities": [
+  "Edward Snowden",
+  "NSA",
+  "Toka",
+  "Ehud Barak",
+  "Andreessen Horowitz",
+  "Hikvision",
+  "Dahua",
+  "Nvidia",
+  "Minority Report",
+  "Jeffrey Epstein"
+ ]
+}

@@ -1,0 +1,90 @@
+[
+ [
+  0,
+  "They're coming for everything. Pretty soon, the aggregation of all of this with AI, they'll be able to predict what you'll do next. That's pre-rime. That's Minority Reporter. If you don't know who Edward Snowden is, he worked for the NSA for quite a few years. kind of made his way up and then he became a whistleblower, a very prominent whistleblower where he exposed all the different ways that the American government was surveilling us and he was able to get out of the country because he is like public enemy number one and"
+ ],
+ [
+  47,
+  "he got out of the country. It's a really crazy story. um and he has been living uh in Russia and it's all sitting on the shelves in the hands of many many many governments I would say all major governments uh and many many many corporations now we know all of these institutions would be very very interested in the kind of capabilities that such a model would produce uh because they can tell us a lot about people that they will never reveal directly in text they will never reveal in voice. Uh these are things that are not public utterances uh but private habits. So where you go, what you do, the order that you open websites in the morning probably"
+ ],
+ [
+  92,
+  "uniquely identifies you relative to even other people of your cohort, even other people living in your building. Uh and they can start to identify you fingerprints you're targeting. And that's just if you're generous enough to assume they're doing this for advertising purposes. Lord only knows how governments will apply these. But my point is that nobody's talking about these capabilities uh the capabilities of these models yet. So we don't know if they exist in an operationally useful form. Uh 100% people are doing these in universities uh small scale. Uh we don't know how they're doing them at large scale. But that doesn't mean that they don't exist. My bet and I have a pretty good record here uh is that they do. uh and uh if they haven't already been baked, if I'm wrong here, I think they"
+ ],
+ [
+  139,
+  "are certainly in the oven. Visual ingestion interpretation has become uh wildly faster. back in the day in 2013 when I came forward and revealed that the NSA was, you know, collecting in mass all of this data as much as they could at the backbone layer, uh, telecommunications providers, internet service providers, uh, data centers internationally. Uh the first thing literally from the president of the United States uh their line of defense was nobody is listening to your phone calls because this was the image that they knew from their poll testing that everybody had of what surveillance is. It's some man with a headset, you know, listening and writing things down. Guys, don't worry. We're not tapping"
+ ],
+ [
+  184,
+  "your phones. We're not tapping your phones. uh don't worry about the other things that we might be doing, but we're not doing those either if you don't ask us directly. We're not going to admit that we're doing those. But you are worried about your phone being tapped in, you know, 2012. And guess what? We're not doing that. We're not doing that. You know, it took people a long time to realize that like social media became a surveillance system. like, comment, subscribe, do all the things that can help boost my channel up. If you got some hype points, hype the video. Of course, nobody was listening to your phone calls at scale, you know, that was done on a targeted basis. Uh, but there"
+ ],
+ [
+  229,
+  "were investigations even back then into the feasibility of it. Could they do it? Of course, the reality was, uh, they couldn't then yet. Uh, they could, you know, parse out a couple lines. They did. They they called them voice cuts. you would kick voice cuts over to analysts and translators to say for this person it was this uh but on the mass scale it wasn't really there well uh back then before um in in the intervening years it took about an hour uh to analyze a m a minute of video so the ratio wasn't really there was a whole lot of processing uh for a very small amount of data um now it's the reverse uh and you can use the recent models I think Nvidia just put out as competitor to the whisper model"
+ ],
+ [
+  274,
+  "uh which is very common. Mhm. Uh where it can do an hour of processing can interpret 30 hours of video. Uh and when you think about the the just distance in how quickly this is going uh the ratio of computation to ingestion uh this is going to be cheap enough computationally to put on chips. And so what happens when this is done on chip? you know, you have a system on chip like a sock in your phone that handles video and whatnot. They already have these like AI cores that they're starting to put um in things. When it's in every convenience store camera, when it is in every waiting room, uh at the hospital, when it's at the entryway to the shopping mall, when it's above, uh the"
+ ],
+ [
+  319,
+  "checkout line, when you're buying a ticket at the movie theater, everything like this. And and what if that chip is preloaded with some version of TOA? What then? Uh TOA builds offensive cyber it offends me, but offensive uh cyber tools sold to governments, intelligence, and law enforcement agencies. reporting describes capabilities to locate, access, and manipulate connected devices, including security cameras and IoT, Internet of Things, potentially watching through them or altering their footage. It was co-founded by former Israeli Prime Minister Ahood Barack, who was also Jeffrey Epstein's like super"
+ ],
+ [
+  365,
+  "duper buddy, right? And is backed by uh US venture capital, including Oh, look at that. Andre and Harowitz A16Z. Basically, TOA can go into any IoT device, any camera, including this camera right here that I'm filming on. Or what about this camera right here? Or what about these cameras right there on mine, yours, whatever? It can go in undetected. Can alter footage as it's being recorded. Can alter footage after it's been recorded. and it leaves no digital forensics whatsoever to tie it back to anybody. So what if these things, these chips that Edward Snowden"
+ ],
+ [
+  413,
+  "is talking about are like preloaded with like a toa terminal type thing. Then all of these things can just every conversation uh that is happening around them and they can do uh different voice identity like they it won't know who you are initially it just sees the voices but then these things can begin to integrate all right uh we have speaker location we have this many faces in the scene we have this many voices in the scene we can begin doing uh you know this is the speaker is this face can we associate this face with this camera feed with over here. It's the guy in the red shirt. You already buy cameras off the shelf um from like uh Hike Vision and Dahwa. They're the uh Chinese"
+ ],
+ [
+  459,
+  "surveillance leaders. Um they can do this attribute detection where they go, you know, these are the different outfits that people are wearing in this scene and move them from camera A to a different field of vision, camera B, and and try to cross associate these and create sort of movements uh to track people across fields. Now, what I'm saying is this is very crude. Right now, you can take the feed of all this surveillance footage and you can shim this in uh for free. Uh sending your footage folder or your event stream, which just clips out, not the whole 24/7 camera feed, but just when they see somebody cross a line, when they see a license plate pop up, when they see a face of interest or whatever, pop that up over to your voice model and go, I want to know everything this person"
+ ],
+ [
+  504,
+  "said. even though nobody's there, no one ever listed uh listened to the footage and I want to start flagging on phrases that come out of that or I just want a report of that. Guys, they're coming for everything pretty soon. The aggregation of all of this with AI, they'll be able to predict what you'll do next. That's pre-rime. That's Minority Report. that can be done right now. But once this is commoditized and productized, the definition of public utterance, things you have said uh that are not in a protected space, a private space, begins to expand"
+ ],
+ [
+  549,
+  "uh to include what you whisper to your wife in an elevator when you're alone. There's no other passenger there, but there's that security camera in the ceiling. Um, and a lot of people now don't don't don't even think that the cameras have audio on them, but increasingly they do because it's simply so cheap. So, uh, that's the audio side of audio. Um, but the emissions of all of your devices, uh, packetized as they go across the routers of the world, uh, not just your phone, um, but your laptop, your car, which has a cellular modem in it, uh, and creates events as it goes down the roadway to all of these license plate readers that are everywhere. Uh, your refrigerator, your office, your school, your electronic payments, uh, your Amazon history, your"
+ ],
+ [
+  594,
+  "air travel, your Gmail box, and so on and so forth. because all of this data has been carefully stockpiled and labeled and organized for decades uh to AI people who are constantly looking for training data. Uh this stuff is like a big beautiful turkey that's just sitting there waiting to be put in the oven. And so that means we have a matter of time until these things are out and being used. Uh I'll I'll try to go through my my conclusion here quickly. But now I I I want to reflect on modern society and averages and how this relates to AI more broadly. Um popularity is really just another way to describe uh the average of our collective behavior. But progress the"
+ ],
+ [
+  639,
+  "thing that drives us away from the way that things have always been toward the new hot thing. uh whether we're talking about practically or we're talking about politically uh that arises from deviation from the norm which is to say the it is unpopular it is above it is new uh novel or a more generous way of describing it would be pre-popular but the idea here is that um the new can never be the average the new uh can never be the popular initially and all of these systems uh sort of are our training on the averages. So what happens when we begin weaving in more and more systemic guard"
+ ],
+ [
+  685,
+  "rails to return behavior through these government corporate systems through these flagging surveillance systems uh that go oh something strange happened here you might want to take a look at this. What happens when we start baking in guard rails to return behaviors from the abnormal toward the normal to nudge to flag to warn and eventually interdict deviations from behaviors that are desired by the system rather than desired by the individual by the person themselves the person who's out there living their free life? And I think this raises the question, can there be freedom without free choice? And and how can we guarantee free choice when we're increasingly trapped in this little system menu of false choices that's being provided by Facebook, by"
+ ],
+ [
+  730,
+  "Twitter, by whatever Tik Tok, uh that's trying to keep you scrolling, keep you in there like the casino removes the clock from the wall. Of course, you personally uh magnificent little mavericks uh with your brave and irrepressible souls. You can make the free choice. Uh, but can you still make a uh application to the human resources system and get a job afterwards? Uh, can you get a mortgage? Will you qualify? Will the dating app uh match you with anybody except serial killers? Uh, because, you know, that that's sort of where you want to think of the system valuing non-normative behaviors. They're not really looking"
+ ],
+ [
+  775,
+  "for exceptional in a positive sense. at least as I've seen in any examples uh they always see the departure from the average as kind of the garbage uh output and so if the different becomes the garbage where are we headed now if you believe that you're being unfairly bucketed evaluated or ranked or scored or otherwise mistreated by these systems will you be able to challenge that uh because right now you already can't find a phone number or an email address to contact somebody at Google or Facebook if their idiot systems ruin your life. It's it's impossible. They don't provide that. They don't see them. It is that is the truth. Especially if you are like a business that relies on"
+ ],
+ [
+  822,
+  "meta products and then you can't get a hold of them or like the only way to get a hold of them is to like get a blue check mark that you have to pay for that maybe you don't really want. And why should I buy a buy that just so that I could get some customer service? Oh, that's right. Because you're not the customer. You're the product. You're not the customer. Remember that. It's like they say, when the when the product is free, you are the product. The bottom line of of of all of this thing that I want you to remember is that what passes for artificial intelligence today again are largely just methods for trying to plot a path toward the average in any mass of arbitrary data. Whoa, whoa, whoa, whoa, whoa, wait,"
+ ],
+ [
+  868,
+  "Snowden. I thought I thought that you should know this, bro. Like the AI, it's going rogue and it has a mind of its own and it's hacking everything. It's breaking containment. What do you mean it's just it's just predictive programming? What do you mean it's just just just code and averages? No, no, no. It's like it's totally like really is like a thing where it like totally has a conscious and totally has goals and those goals are always nefarious against humans. Duh, bro. Don't you pay attention. Terribly useful. and and someday soon I I think frightfully useful. And so we have to guard ourselves right now from the"
+ ],
+ [
+  914,
+  "beginning, people in this audience, the people who are in this industry, the people who are working on this uh from the idea that the average is desired, the fact that the average is the ideal collectively or individually. Uh the average is not the ideal. The average is the enemy. The average is slo. The average is unoriginal. The average is uninspired. It is the bad habit. It is the skipped workout. It is the worthless television filler episode. It is us at our lowest and most common. And more seriously, it is the weight of all of our past mistakes that have built up as we have grown and learned. We are smarter now today than we have ever been in the past as children. We need technology to help humanity escape away from the"
+ ],
+ [
+  960,
+  "average and toward our finest moments. What I fear is that an ignorance of this uh is more likely instead to chain us toward that weight of our past mistakes. So I'll leave you with this so we have some time for questions. We must guarantee for our people everywhere the freedom from the system because if we do not have freedom from the system, we will be reduced inevitably to simply pieces of it."
+ ]
+]
