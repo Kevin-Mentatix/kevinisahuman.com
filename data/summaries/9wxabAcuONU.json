@@ -1,0 +1,46 @@
+{
+ "metaDescription": "Kevin's Friday stream debunks a fake Bill Gates blog, covers the Epstein files veto, Time's Dario Amodei pick, and argues for open-source AI.",
+ "summary": "This Friday stream covers a fake Bill Gates blog, the Epstein files fight, and Kevin's case for open-source AI. Kevin says he was fooled by an AI-generated TMZ-watermarked photo and a fabricated Gates post titled \"Our Last Christmas Before Everything Changes\". He reports that Grok and an AI-detection tool flagged the post as fake. Kevin criticizes Time naming Anthropic's Dario Amodei person of the year, and discusses Trump's veto of the Epstein files bill and Luigi Mangione's sentence. He reacts to a Dylan Ratigan clip arguing closed-source AI is overpriced against Chinese open-source models, and urges viewers to support open source and digital sovereignty.",
+ "keyMoments": [
+  {
+   "t": 0,
+   "label": "Stream Opens And Community Updates"
+  },
+  {
+   "t": 1441,
+   "label": "Time's Person Of The Year Criticism"
+  },
+  {
+   "t": 2039,
+   "label": "Fake Images And The Gates Hoax"
+  },
+  {
+   "t": 2775,
+   "label": "Epstein Files Veto And Luigi Mangione"
+  },
+  {
+   "t": 3840,
+   "label": "Reacting To Dylan Ratigan On Anthropic"
+  },
+  {
+   "t": 6139,
+   "label": "Local AI And Digital Sovereignty"
+  },
+  {
+   "t": 6826,
+   "label": "Takeaways: Truth Discernment And Open Source"
+  }
+ ],
+ "entities": [
+  "Bill Gates",
+  "Dario Amodei",
+  "Anthropic",
+  "Dylan Ratigan",
+  "Epstein files",
+  "Thomas Massie",
+  "Luigi Mangione",
+  "open-source AI",
+  "The Nerd Reich",
+  "Grok"
+ ]
+}
