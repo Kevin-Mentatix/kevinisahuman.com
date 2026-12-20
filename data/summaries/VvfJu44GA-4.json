@@ -1,0 +1,42 @@
+{
+ "metaDescription": "Kevin explains how he was fooled by a fake TMZ photo of Tucker Carlson and Peter Thiel, then debunks a fake Bill Gates 'Our Last Christmas' blog post.",
+ "summary": "This video is about how AI-generated fakes are fooling viewers and creators, using a fabricated Bill Gates blog post as the main example. Kevin says a viral post titled \"Our Last Christmas Before Everything Changes\" was falsely attributed to Gates. He reports that Grok said no such blog existed, an AI detection tool scored the image 97% AI-generated, and fact-checkers traced it to The People's Voice, which he describes as a known fake news site. Kevin also admits he fell for a fake TMZ-watermarked image of Tucker Carlson, Peter Thiel and Alex Jones. He argues the post-truth age demands more diligence and commits to verifying more before posting.",
+ "keyMoments": [
+  {
+   "t": 0,
+   "label": "The Fake Bill Gates Christmas Blog"
+  },
+  {
+   "t": 45,
+   "label": "Fooled By A Fake TMZ Photo"
+  },
+  {
+   "t": 186,
+   "label": "Checking The Gates Blog Claim"
+  },
+  {
+   "t": 279,
+   "label": "AI Detector And Fact-Checkers Weigh In"
+  },
+  {
+   "t": 324,
+   "label": "Distrust Of Fact Checkers"
+  },
+  {
+   "t": 369,
+   "label": "Navigating The Post-Truth Age"
+  }
+ ],
+ "entities": [
+  "Bill Gates",
+  "The People's Voice",
+  "TMZ",
+  "Tucker Carlson",
+  "Peter Thiel",
+  "Alex Jones",
+  "Grok",
+  "Snopes",
+  "AI-generated images",
+  "Post-truth age"
+ ]
+}
