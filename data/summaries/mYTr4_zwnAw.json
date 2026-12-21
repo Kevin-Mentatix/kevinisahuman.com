@@ -1,0 +1,52 @@
+{
+ "metaDescription": "Kevin reacts to Timothée Chalamet's SNL AI-safety plea, ties it to effective altruism and Anthropic, and covers Palantir, LDS investments and smart TV ACR tracking.",
+ "summary": "This Sunday live stream is a hang-out in which Kevin discusses Timothée Chalamet's off-script AI guardrails message on Saturday Night Live. Kevin argues it is the start of a coordinated celebrity push for AI doomerism tied to effective altruism, Anthropic, and regulatory capture, possibly followed by digital ID requirements. He defends creator Ian Carroll against \"AI psychosis\" claims and mentions XQC's vibe coding. He reads a report that the Mormon church's Ensign Peak Advisors holds Palantir shares, then watches a CyberMaddy video on smart TV tracking and automatic content recognition (ACR). He also talks coffee, Apple TV, and his Discord book club.",
+ "keyMoments": [
+  {
+   "t": 0,
+   "label": "Stream Start And Audio Echo Issues"
+  },
+  {
+   "t": 811,
+   "label": "Chalamet's SNL AI Guardrails Message"
+  },
+  {
+   "t": 1832,
+   "label": "Effective Altruism, FTX, And Anthropic"
+  },
+  {
+   "t": 2336,
+   "label": "Ian Carroll, XQC, And AI Psychosis"
+  },
+  {
+   "t": 3629,
+   "label": "Mormon Church's Palantir Shares"
+  },
+  {
+   "t": 4227,
+   "label": "CyberMaddy On Smart TV Tracking"
+  },
+  {
+   "t": 5328,
+   "label": "Hollywood Push For AI Doomerism"
+  },
+  {
+   "t": 5739,
+   "label": "Closing And Discord Book Club"
+  }
+ ],
+ "entities": [
+  "Timothée Chalamet",
+  "Saturday Night Live",
+  "Effective Altruism",
+  "Anthropic",
+  "Sam Bankman-Fried",
+  "Ian Carroll",
+  "Palantir",
+  "Ensign Peak Advisors",
+  "CyberMaddy",
+  "Automatic Content Recognition",
+  "Apple TV",
+  "Discord"
+ ]
+}
