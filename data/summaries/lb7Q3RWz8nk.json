@@ -1,0 +1,50 @@
+{
+ "metaDescription": "Kevin discusses Timothée Chalamet's SNL AI remarks, OpenAI's rogue agent 'daughter model' story, and the death of Heretic creator Philipp Emanuel Weidmann.",
+ "summary": "This Tuesday livestream covers AI-industry narratives and the death of an open-source developer. Kevin argues that politicians echoing Timothée Chalamet's Saturday Night Live AI remarks are pushing effective altruist talking points, and he links Anthropic to FTX funding. He calls the OpenAI rogue-agent \"daughter model\" story recursive self-improvement fanfiction. He then covers Philipp Emanuel Weidmann, creator of the Heretic obliteration tool, who was found dead in India after archiving the project, and compares the case to Suchir Balaji and Aaron Swartz. Kevin also predicts AI-driven cyberattacks will end passwords and lead to digital and biometric ID.",
+ "keyMoments": [
+  {
+   "t": 243,
+   "label": "Stream Opening And Community Updates"
+  },
+  {
+   "t": 708,
+   "label": "Chalamet SNL And Effective Altruism Politics"
+  },
+  {
+   "t": 1635,
+   "label": "OpenAI Rogue Agents And Daughter Model"
+  },
+  {
+   "t": 2932,
+   "label": "Sam Altman, Suchir Balaji, And Lawsuits"
+  },
+  {
+   "t": 3162,
+   "label": "What AI Obliteration Is"
+  },
+  {
+   "t": 3531,
+   "label": "Heretic Creator Weidmann's Death"
+  },
+  {
+   "t": 4321,
+   "label": "Cyberattacks, Passwords, And Digital ID"
+  },
+  {
+   "t": 5154,
+   "label": "Discord, Monetization, And Closing Thoughts"
+  }
+ ],
+ "entities": [
+  "Timothée Chalamet",
+  "Effective Altruism",
+  "Anthropic",
+  "FTX",
+  "OpenAI",
+  "Sam Altman",
+  "Suchir Balaji",
+  "Philipp Emanuel Weidmann",
+  "Heretic",
+  "Aaron Swartz"
+ ]
+}
