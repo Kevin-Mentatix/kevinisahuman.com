@@ -1,0 +1,41 @@
+{
+ "metaDescription": "Kevin examines the death of Heretic creator Philipp Emanuel Weidman and links it to Suchir Balaji, OpenAI and open-source AI model obliteration.",
+ "summary": "This video covers the death of Philipp Emanuel Weidman, creator of the open-source tool Heretic, and why some people compare it to Suchir Balaji's death. Kevin explains that Heretic automates \"obliteration,\" which removes an AI model's refusal behavior, and argues this threatens frontier labs like OpenAI and Anthropic. He reports that Weidman archived the repository and posted a farewell note before being found dead in his home in Bopal, India, on November 29. According to Kevin, police have not announced a cause of death. Kevin says he suspects foul play in Balaji's case, but cautions that Weidman's cause of death is unknown.",
+ "keyMoments": [
+  {
+   "t": 0,
+   "label": "Balaji Death And Open-Source Threat"
+  },
+  {
+   "t": 138,
+   "label": "What AI Obliteration Actually Does"
+  },
+  {
+   "t": 231,
+   "label": "Heretic And Sovereign Open Models"
+  },
+  {
+   "t": 372,
+   "label": "Weidman Found Dead In India"
+  },
+  {
+   "t": 419,
+   "label": "Final Days And Farewell Post"
+  },
+  {
+   "t": 601,
+   "label": "Aaron Swartz And Balaji Comparisons"
+  }
+ ],
+ "entities": [
+  "Philipp Emanuel Weidman",
+  "Heretic",
+  "Obliteration",
+  "Suchir Balaji",
+  "OpenAI",
+  "Anthropic",
+  "Sam Altman",
+  "Aaron Swartz",
+  "Open-source AI models"
+ ]
+}
