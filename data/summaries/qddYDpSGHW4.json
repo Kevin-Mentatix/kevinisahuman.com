@@ -1,0 +1,44 @@
+{
+ "metaDescription": "Kevin covers tech companies hiring witches and astrologers, the fight over open-source software, an EA march to freeze AI, and FTX money in Anthropic.",
+ "summary": "This Christmas Eve live stream is a holiday hangout in which Kevin covers AI-industry news and community updates. Kevin reacts to Futurism and Business Insider reports that OpenAI, Meta and other tech firms hire witches and astrologers, and jokes about becoming a Palo Alto tech witch. He urges viewers to oppose any ban or regulation of open-source software, calling it the biggest battle over internet freedom. He criticizes the March 13 \"freeze AI\" march and its speakers as tied to effective altruism and rationalism. He also reads a post saying FTX customer funds paid for Anthropic's early investment. Kevin announces upcoming merch and a Discord afterparty.",
+ "keyMoments": [
+  {
+   "t": 0,
+   "label": "Christmas Eve Welcome And Community Updates"
+  },
+  {
+   "t": 934,
+   "label": "Tech Companies Hiring Witches And Astrologers"
+  },
+  {
+   "t": 2051,
+   "label": "Defending Open-Source Software From Regulation"
+  },
+  {
+   "t": 2796,
+   "label": "Freeze AI March And Effective Altruism"
+  },
+  {
+   "t": 3624,
+   "label": "FTX Money Behind Anthropic's Early Funding"
+  },
+  {
+   "t": 4227,
+   "label": "Wrap-Up, Merch And Discord Afterparty"
+  }
+ ],
+ "entities": [
+  "Anthropic",
+  "OpenAI",
+  "Meta",
+  "Futurism",
+  "Business Insider",
+  "FTX",
+  "Sam Bankman-Fried",
+  "Effective Altruism",
+  "Rationalism",
+  "Open-source software",
+  "Tristan Harris",
+  "80,000 Hours"
+ ]
+}
