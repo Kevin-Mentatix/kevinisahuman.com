@@ -1,0 +1,34 @@
+{
+ "metaDescription": "Kevin argues the March 13 Freeze AI safety march is tied to effective altruism and rationalism, citing Tristan Harris and 80,000 Hours.",
+ "summary": "This video is Kevin's critique of the planned March 13 \"Freeze AI\" safety march in London and San Francisco, which he says is run by AI whistleblowers connected to effective altruism and rationalism. Kevin argues the doom messaging works as controlled opposition that raises AI company valuations and invites regulation that benefits those companies. He names Jacob Coxon, who left Anthropic, and Tristan Harris, and he links the YouTube channel AI in Context to 80,000 Hours. Kevin also says he once fell for AI doomerism after reading If Anyone Builds It, Everyone Dies by Eliezer Yudkowsky and Nate Soares. He speculates that calls to pace the frontier reflect slowing model improvements.",
+ "keyMoments": [
+  {
+   "t": 0,
+   "label": "Controlled Opposition And The Freeze AI March"
+  },
+  {
+   "t": 138,
+   "label": "Jacob Coxon And Tristan Harris Ties"
+  },
+  {
+   "t": 276,
+   "label": "AI in Context And 80,000 Hours"
+  },
+  {
+   "t": 413,
+   "label": "Pacing The Frontier And Regulation Theory"
+  }
+ ],
+ "entities": [
+  "Freeze AI march",
+  "Effective altruism",
+  "Rationalism",
+  "Tristan Harris",
+  "Jacob Coxon",
+  "Anthropic",
+  "80,000 Hours",
+  "AI in Context",
+  "Eliezer Yudkowsky",
+  "Nate Soares"
+ ]
+}
