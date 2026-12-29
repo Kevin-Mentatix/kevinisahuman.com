@@ -1,0 +1,42 @@
+{
+ "metaDescription": "Kevin explains how AI training on AI-generated content creates an 'ouroboros' effect, citing a Patterns study on cultural stagnation and the case for local, open-source models.",
+ "summary": "This video is Kevin's argument that generative AI is eating its own output and degrading the internet. Kevin reads a Futurism article on a Patterns study in which a text-to-image generator linked to an image-to-text system converged on generic images, which researchers called \"visual elevator music.\" Kevin cites Ahmed Elgammal's warning of cultural stagnation and argues that AI-generated content is already pushed to the top by algorithms. Kevin claims training data is nearly exhausted and AI companies will need to integrate AI into everything to gather new human data. He urges people to use locally run, open-source models and train their own tools rather than feed AI companies such as Anthropic and OpenAI.",
+ "keyMoments": [
+  {
+   "t": 0,
+   "label": "The Ouroboros Effect of the Internet"
+  },
+  {
+   "t": 137,
+   "label": "AI Adoption Report and Automation"
+  },
+  {
+   "t": 275,
+   "label": "Model Collapse and Synthetic Data"
+  },
+  {
+   "t": 320,
+   "label": "Visual Elevator Music Study"
+  },
+  {
+   "t": 459,
+   "label": "Running Out of Training Data"
+  },
+  {
+   "t": 596,
+   "label": "Training Your Own Local Models"
+  }
+ ],
+ "entities": [
+  "Ouroboros",
+  "Futurism",
+  "Patterns journal",
+  "Ahmed Elgammal",
+  "Model collapse",
+  "Dead internet theory",
+  "OpenAI",
+  "Anthropic",
+  "Open source",
+  "ChatGPT"
+ ]
+}
