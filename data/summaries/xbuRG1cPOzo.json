@@ -1,0 +1,41 @@
+{
+ "metaDescription": "Kevin argues AI from OpenAI and Anthropic is eroding human skills and purpose, using math as an example, and warns of surveillance and threats to open-source software.",
+ "summary": "This video is about Kevin's concern that AI is destroying skill acquisition and, with it, human purpose. Reacting to a tweet that criticizes OpenAI and Anthropic for using models to solve open math problems, Kevin argues AI is built on IP theft and is being used to replace human skills instead of enhancing them. He says no one will have a reason to learn a trade or study higher mathematics if AI commoditizes it. Kevin says he does not fear AI itself, calling claims of containment breaks and recursive self-improvement fake. He says his worries are human-led: AI as surveillance infrastructure, the possible outlawing of open-source software, and transhumanist goals.",
+ "keyMoments": [
+  {
+   "t": 0,
+   "label": "Tweet On Losing Purpose To AI"
+  },
+  {
+   "t": 93,
+   "label": "AI Built On IP Theft"
+  },
+  {
+   "t": 140,
+   "label": "Skills, Contribution, And Human Purpose"
+  },
+  {
+   "t": 232,
+   "label": "AI Enhancing Versus Replacing Skills"
+  },
+  {
+   "t": 324,
+   "label": "Society Without Purpose Or Drive"
+  },
+  {
+   "t": 370,
+   "label": "Surveillance, Open Source, And Transhumanists"
+  }
+ ],
+ "entities": [
+  "OpenAI",
+  "Anthropic",
+  "Jaron Lanier",
+  "AI and human skills",
+  "Intellectual property theft",
+  "Surveillance state",
+  "Open-source software",
+  "Transhumanism",
+  "Mathematics"
+ ]
+}
